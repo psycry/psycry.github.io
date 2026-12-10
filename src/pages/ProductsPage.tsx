@@ -22,19 +22,47 @@ const ProductsPage: React.FC = () => (
         {/* Services Overview Section */}
         <section className="py-20 bg-slate-800/50">
             <div className="container mx-auto px-6 text-center">
-                <h2 className="text-3xl font-bold text-slate-100 mb-12">Products</h2>
-                <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700" style={{transform: 'none !important', transition: 'none !important'}}>
-                        <h3 className="text-2xl font-bold text-white mb-4">Independent Systems &amp; Research</h3>
-                        <p className="text-slate-400 mb-6">
-                            Private quantitative research, low-latency execution tooling, and autonomous systems engineering.
+                <h2 className="text-3xl font-bold text-slate-100 mb-4">Digital Nomad LLC — Active Systems &amp; Products</h2>
+                <p className="text-slate-400 mb-12 max-w-3xl mx-auto">
+                    Digital Nomad LLC operates software systems, live-market trading infrastructure, living systems specifications, and autonomous agent workflows.
+                </p>
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto text-left">
+                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
+                        <h3 className="text-xl font-bold text-white mb-3">Phronarch</h3>
+                        <p className="text-slate-400 text-sm leading-relaxed">
+                            Multi-venue trading infrastructure supporting Alpaca (equities and whole-share inverse ETFs BITI and SETH), Coinbase Advanced, and Kraken Spot with per-account live and paper tabs, database-stored credentials, Bayesian/EWMA weighting, and <code>.ndjson.gz</code> replay endpoints.
                         </p>
                     </div>
-                    {/*<div className="bg-slate-900 p-8 rounded-lg border border-slate-700 hover:border-teal-500 transition-all transform hover:-translate-y-2">*/}
-                    {/*    <h3 className="text-2xl font-bold text-white mb-4">Services</h3>*/}
-                    {/*    <p className="text-slate-400 mb-6">Step-by-step guidance on the tech, strategy, and mindset needed to launch your new life as a Digital Nomad.</p>*/}
-                    {/*    <a href="#services" className="font-semibold text-purple-400 hover:text-purple-300">View Consulting Paths &rarr;</a>*/}
-                    {/*</div>*/}
+                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
+                        <h3 className="text-xl font-bold text-white mb-3">Living Systems (LSM &amp; LSA)</h3>
+                        <p className="text-slate-400 text-sm leading-relaxed">
+                            Specification and engineering framework focused on autopoietic software, intrinsic self-verifying code, zero-indexed term notes, binding invariants, and cross-model audits.
+                        </p>
+                    </div>
+                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
+                        <h3 className="text-xl font-bold text-white mb-3">Agent Smith &amp; Nexus State Bus</h3>
+                        <p className="text-slate-400 text-sm leading-relaxed">
+                            Closed-source orchestration in <code>psycry/agent_smith</code> routed through AGY commands and coordinated via the Master Ledger (Nexus State Bus) on OCI Ampere A1 and local nodes.
+                        </p>
+                    </div>
+                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
+                        <h3 className="text-xl font-bold text-white mb-3">ShelterSource / Nomad Nexus</h3>
+                        <p className="text-slate-400 text-sm leading-relaxed">
+                            Flutter application architecture covering map optimization, Firebase persistence, and dependency injection.
+                        </p>
+                    </div>
+                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
+                        <h3 className="text-xl font-bold text-white mb-3">Meridian Chronicles &amp; Hum-to-Music AI</h3>
+                        <p className="text-slate-400 text-sm leading-relaxed">
+                            Science fiction series in third-person limited perspective with biohacking, wetware, military and rogue AI, and spacetime-warping factions, paired with AI video and hum-to-music prompt translation.
+                        </p>
+                    </div>
+                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
+                        <h3 className="text-xl font-bold text-white mb-3">Commercial &amp; Field Operations</h3>
+                        <p className="text-slate-400 text-sm leading-relaxed">
+                            Operating accounts via Found and Bluevine under Digital Nomad LLC, alongside AI evaluation and engineering contracts and stadium event operations in Charlotte, NC.
+                        </p>
+                    </div>
                 </div>
             </div>
         </section>
