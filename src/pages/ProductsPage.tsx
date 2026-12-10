@@ -26,41 +26,23 @@ const ProductsPage: React.FC = () => (
                 <p className="text-slate-400 mb-12 max-w-3xl mx-auto">
                     Digital Nomad LLC operates software systems, live-market trading infrastructure, living systems specifications, and autonomous agent workflows.
                 </p>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto text-left">
+                <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto text-left">
                     <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
                         <h3 className="text-xl font-bold text-white mb-3">Phronarch</h3>
                         <p className="text-slate-400 text-sm leading-relaxed">
-                            Multi-venue trading infrastructure supporting Alpaca (equities and whole-share inverse ETFs BITI and SETH), Coinbase Advanced, and Kraken Spot with per-account live and paper tabs, database-stored credentials, Bayesian/EWMA weighting, and <code>.ndjson.gz</code> replay endpoints.
+                            Multi-venue quantitative stock and crypto trading infrastructure and automated execution platform.
+                        </p>
+                    </div>
+                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
+                        <h3 className="text-xl font-bold text-white mb-3">Shelter Source</h3>
+                        <p className="text-slate-400 text-sm leading-relaxed">
+                            Crowdsourced community resource discovery platform.
                         </p>
                     </div>
                     <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
                         <h3 className="text-xl font-bold text-white mb-3">Living Systems (LSM &amp; LSA)</h3>
                         <p className="text-slate-400 text-sm leading-relaxed">
                             Specification and engineering framework focused on autopoietic software, intrinsic self-verifying code, zero-indexed term notes, binding invariants, and cross-model audits.
-                        </p>
-                    </div>
-                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
-                        <h3 className="text-xl font-bold text-white mb-3">Agent Smith &amp; Nexus State Bus</h3>
-                        <p className="text-slate-400 text-sm leading-relaxed">
-                            Closed-source orchestration in <code>psycry/agent_smith</code> routed through AGY commands and coordinated via the Master Ledger (Nexus State Bus) on OCI Ampere A1 and local nodes.
-                        </p>
-                    </div>
-                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
-                        <h3 className="text-xl font-bold text-white mb-3">ShelterSource / Nomad Nexus</h3>
-                        <p className="text-slate-400 text-sm leading-relaxed">
-                            Flutter application architecture covering map optimization, Firebase persistence, and dependency injection.
-                        </p>
-                    </div>
-                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
-                        <h3 className="text-xl font-bold text-white mb-3">Meridian Chronicles &amp; Hum-to-Music AI</h3>
-                        <p className="text-slate-400 text-sm leading-relaxed">
-                            Science fiction series in third-person limited perspective with biohacking, wetware, military and rogue AI, and spacetime-warping factions, paired with AI video and hum-to-music prompt translation.
-                        </p>
-                    </div>
-                    <div className="bg-slate-900 p-8 rounded-lg border border-slate-700">
-                        <h3 className="text-xl font-bold text-white mb-3">Commercial &amp; Field Operations</h3>
-                        <p className="text-slate-400 text-sm leading-relaxed">
-                            Operating accounts via Found and Bluevine under Digital Nomad LLC, alongside AI evaluation and engineering contracts and stadium event operations in Charlotte, NC.
                         </p>
                     </div>
                 </div>
