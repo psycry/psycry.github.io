@@ -30,24 +30,25 @@ other security headers. Source artwork not served by the site lives in `design/`
 
 ## Hosting and DNS
 
-Live now at https://digitalnomad-sh.psycry-com.workers.dev (Cloudflare) and https://psycry.github.io
-(GitHub Pages). The domain is still a GoDaddy masked-forward frame around psycry.github.io, which
-hides the real page from search engines and phones. **Do not add `public/CNAME`** while that frame
-exists — it would create a redirect loop.
+`npm run deploy:cloudflare` runs the checks, then publishes `dist/` to the Cloudflare Worker
+`digitalnomad-sh`. `wrangler.toml` attaches `digitalnomad.sh` and `www.digitalnomad.sh` as custom
+domains and keeps https://digitalnomad-sh.psycry-com.workers.dev enabled.
 
-Cutover to Cloudflare:
+DNS (moved 2026-12-16): the zone is on Cloudflare (Free plan, nameservers `collins` / `rory`
+`.ns.cloudflare.com`); GoDaddy is still the registrar, and the old masked-forward records were
+deleted. Some filtered networks block the whole `.sh` TLD (connection reset on the TLS hello), so
+check the domain from an unfiltered network.
 
-1. Cloudflare dashboard → Add a domain → `digitalnomad.sh` (Free plan); note the two
-   `*.ns.cloudflare.com` nameservers.
-2. GoDaddy → digitalnomad.sh → Nameservers → "I'll use my own" → enter those two. Remove the
-   GoDaddy forwarding.
-3. Once the zone is Active, add to `wrangler.toml` and run `npm run deploy:cloudflare`:
-   ```toml
-   routes = [
-     { pattern = "digitalnomad.sh", custom_domain = true },
-     { pattern = "www.digitalnomad.sh", custom_domain = true },
-   ]
-   ```
-4. Verify: `curl -sI https://digitalnomad.sh/ | grep -iE '^(HTTP|content-security-policy)'`.
+`npm run deploy` still publishes to GitHub Pages (https://psycry.github.io). That copy no longer
+backs the domain; don't add `public/CNAME` unless GitHub Pages should take the domain back.
+
+Open items: redirect `www` to the apex (Cloudflare Redirect Rule, as in the psycry.com README), and
+decide whether to keep the GitHub Pages copy.
+
+Verify (from an unfiltered network):
+
+```sh
+curl -sI https://digitalnomad.sh/ | grep -iE '^(HTTP|content-security-policy)'
+```
 
 The `nomad-nexus/` directory is a legacy Next.js prototype and is not part of the build.
