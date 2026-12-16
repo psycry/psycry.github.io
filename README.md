@@ -1,6 +1,6 @@
 # digitalnomad.sh
 
-Website for Digital Nomad LLC: active systems (Phronarch, Living Systems LSM/LSA, HumSynth,
+Website for Digital Nomad LLC: active systems (Phronarch, Living Systems Methodology (LSM) & Living Systems Architecture (LSA), HumSynth,
 ShelterSource), the Living Systems Methodology, services, and contact.
 
 ## How it works

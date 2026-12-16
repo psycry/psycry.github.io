@@ -62,7 +62,7 @@ export const content: Site = {
   name: 'Digital Nomad',
   legalName: 'Digital Nomad LLC',
   origin: 'https://digitalnomad.sh',
-  title: 'Digital Nomad LLC — Software Engineering & Living Systems',
+  title: 'Digital Nomad LLC — Software Engineering & Living Systems Methodology',
   description:
     'Digital Nomad LLC builds and operates autonomous software — trading infrastructure, real-time audio DSP, and agent workflows — under the Living Systems Methodology.',
   themeColor: '#07090c',
@@ -83,7 +83,7 @@ export const content: Site = {
     nav: 'Systems',
     eyebrow: 'In operation',
     title: 'Active systems',
-    lead: 'Software we build and run ourselves: live-market trading infrastructure, living systems specifications, and real-time audio.',
+    lead: 'Software we build and run ourselves: live-market trading infrastructure, the Living Systems Methodology and Living Systems Architecture specifications, and real-time audio.',
     entries: [
       {
         id: 'phronarch',
@@ -98,7 +98,7 @@ export const content: Site = {
       },
       {
         id: 'living-systems',
-        name: 'Living Systems (LSM & LSA)',
+        name: 'Living Systems Methodology (LSM) & Living Systems Architecture (LSA)',
         status: 'LSM v1.4 · LSA v5.4.0 · Profile v3.0',
         summary:
           'Specification and engineering framework for autopoietic, self-verifying software — an open methodology with proprietary runtime tooling.',
@@ -133,7 +133,7 @@ export const content: Site = {
     nav: 'Method',
     eyebrow: 'How we build',
     title: 'The Living Systems Methodology',
-    lead: 'Every system here is built and operated under the Living Systems Methodology (LSM v1.4) and Architecture (LSA v5.4.0).',
+    lead: 'Every system here is built and operated under the Living Systems Methodology (LSM v1.4) and the Living Systems Architecture (LSA v5.4.0).',
     principles: [
       {
         title: 'Ground truth over performance',
