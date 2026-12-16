@@ -1,25 +1,17 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import path from 'path';
 
-// https://vitejs.dev/config/
+// Relative base keeps asset URLs valid on both psycry.github.io and the digitalnomad.sh custom domain.
 export default defineConfig({
-  base: './', // This is important for GitHub Pages
+  base: './',
   plugins: [react()],
-  resolve: {
-    alias: {
-      '@': path.resolve(__dirname, './src'),
-    },
-  },
   server: {
     port: 3000,
-    open: true,
   },
   build: {
     outDir: 'dist',
     emptyOutDir: true,
-    sourcemap: false, // Disable source maps for production
+    sourcemap: false,
     minify: 'terser',
-    target: 'esnext',
   },
 });

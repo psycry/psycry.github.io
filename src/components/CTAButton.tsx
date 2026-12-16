@@ -1,22 +1,24 @@
-import * as React from 'react';
+import type { ReactNode } from 'react';
 
 type CTAButtonProps = {
-    children: React.ReactNode;
-    className?: string;
-    href?: string;
+  href: string;
+  children: ReactNode;
+  variant?: 'primary' | 'secondary';
 };
 
-const CTAButton: React.FC<CTAButtonProps> = ({ children, className = '', href = "#contact" }) => (
-    <a
-        href={href}
-        onClick={(e) => {
-            e.preventDefault();
-            window.location.hash = href.replace('#', '');
-        }}
-        className={`inline-block bg-gradient-to-r from-purple-500 to-teal-500 text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:shadow-purple-500/50 transition-all transform hover:scale-105 ${className}`}
-    >
-        {children}
-    </a>
+const variants = {
+  primary:
+    'bg-gradient-to-r from-purple-500 to-teal-500 text-white shadow-lg hover:shadow-purple-500/40',
+  secondary: 'border border-slate-600 text-slate-200 hover:border-teal-400 hover:text-teal-300',
+};
+
+const CTAButton = ({ href, children, variant = 'primary' }: CTAButtonProps) => (
+  <a
+    href={href}
+    className={`inline-block rounded-lg px-8 py-3 font-bold transition-all hover:scale-105 motion-reduce:transform-none ${variants[variant]}`}
+  >
+    {children}
+  </a>
 );
 
 export default CTAButton;

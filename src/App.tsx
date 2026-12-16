@@ -1,62 +1,44 @@
-import * as React from 'react';
-import { useState, useEffect } from 'react';
+import { useEffect } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
-import HomePage from './pages/HomePage';
-import AboutPage from './pages/AboutPage';
-import ServicesPage from './pages/ServicesPage';
-import ContactPage from './pages/ContactPage';
-import ProductsPage from "@/pages/ProductsPage";
-import ThankYouPage from "@/pages/ThankYouPage";
+import HeroSection from './sections/HeroSection';
+import SystemsSection from './sections/SystemsSection';
+import MethodSection from './sections/MethodSection';
+import ServicesSection from './sections/ServicesSection';
+import AboutSection from './sections/AboutSection';
+import ContactSection from './sections/ContactSection';
 
-const App: React.FC = () => {
-    // Simple hash-based routing
-    const [currentPage, setCurrentPage] = useState(window.location.hash.replace('#', '') || 'home');
+// Content renders after the browser's initial fragment scroll, so honor deep links (e.g. /#contact) once mounted.
+const useInitialHashScroll = () => {
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (id) document.getElementById(id)?.scrollIntoView();
+  }, []);
+};
 
-    useEffect(() => {
-        const handleHashChange = () => {
-            const page = window.location.hash.replace('#', '') || 'home';
-            setCurrentPage(page);
-            window.scrollTo(0, 0);
-        };
-        // Set initial page from hash
-        handleHashChange();
+const App = () => {
+  useInitialHashScroll();
 
-        window.addEventListener('hashchange', handleHashChange);
-        return () => window.removeEventListener('hashchange', handleHashChange);
-    }, []);
-
-    const renderPage = () => {
-        // Handle thank-you page
-        if (currentPage === 'thank-you') {
-            return <ThankYouPage />;
-        }
-        
-        // Handle other pages with hash-based routing
-        switch (currentPage) {
-            case 'about':
-                return <AboutPage />;
-            case 'services':
-                return <ServicesPage />;
-            case 'contact':
-                return <ContactPage />;
-            case 'products':
-                return <ProductsPage />;
-            case 'home':
-            default:
-                return <HomePage />;
-        }
-    };
-
-    return (
-        <div className="bg-slate-900 font-sans">
-            <Header currentPage={currentPage} setCurrentPage={setCurrentPage} />
-            <main>
-                {renderPage()}
-            </main>
-            <Footer />
-        </div>
-    );
+  return (
+    <>
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-teal-500 focus:px-4 focus:py-2 focus:font-semibold focus:text-slate-900"
+      >
+        Skip to content
+      </a>
+      <Header />
+      <main id="main">
+        <HeroSection />
+        <SystemsSection />
+        <MethodSection />
+        <ServicesSection />
+        <AboutSection />
+        <ContactSection />
+      </main>
+      <Footer />
+    </>
+  );
 };
 
 export default App;
