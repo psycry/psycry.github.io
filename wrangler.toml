@@ -1,0 +1,9 @@
+# Cloudflare Worker serving the digitalnomad.sh static build (assets only: no script or secrets).
+# Deploy with `npm run deploy:cloudflare`.
+name = "digitalnomad-sh"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
