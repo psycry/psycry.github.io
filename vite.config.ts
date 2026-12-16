@@ -1,17 +1,12 @@
 import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
 
-// Relative base keeps asset URLs valid on both psycry.github.io and the digitalnomad.sh custom domain.
-export default defineConfig({
-  base: './',
-  plugins: [react()],
-  server: {
-    port: 3000,
-  },
+// Two-pass static build (see scripts/prerender.mjs). The client pass bundles the stylesheet and
+// fonts referenced by index.html; the SSR pass compiles src/entry-server.tsx so every page can be
+// rendered to plain HTML at build time. No JavaScript ships to browsers.
+export default defineConfig(({ isSsrBuild }) => ({
   build: {
-    outDir: 'dist',
-    emptyOutDir: true,
-    sourcemap: false,
-    minify: 'terser',
+    copyPublicDir: !isSsrBuild,
+    // Keep every font a real file: the CSP has no data: font source, and files cache separately.
+    assetsInlineLimit: 0,
   },
-});
+}));
