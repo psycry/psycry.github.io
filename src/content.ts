@@ -66,7 +66,7 @@ export const content: Site = {
   description:
     'Digital Nomad LLC builds and operates autonomous software — trading infrastructure, real-time audio DSP, and agent workflows — under the Living Systems Methodology.',
   themeColor: '#07090c',
-  logo: { src: '/digitial_nomad_logo_bright.png', width: 477, height: 397 },
+  logo: { src: '/dn-logo.png', width: 256, height: 256 },
   socialImage: {
     src: '/og.png',
     width: 1200,
