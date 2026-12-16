@@ -64,7 +64,7 @@ export const content: Site = {
   origin: 'https://digitalnomad.sh',
   title: 'Digital Nomad LLC — Software Engineering & Living Systems',
   description:
-    'Digital Nomad LLC builds and operates autonomous software — trading infrastructure, real-time audio DSP, and agent workflows — under the Living Systems method.',
+    'Digital Nomad LLC builds and operates autonomous software — trading infrastructure, real-time audio DSP, and agent workflows — under the Living Systems Methodology.',
   themeColor: '#07090c',
   logo: { src: '/digitial_nomad_logo_bright.png', width: 477, height: 397 },
   socialImage: {
@@ -76,7 +76,7 @@ export const content: Site = {
   hero: {
     eyebrow: 'Digital Nomad LLC',
     title: 'Living systems, engineered.',
-    lead: 'We build and operate autonomous software — multi-venue trading infrastructure, real-time audio DSP, and agent workflows — under our own Living Systems method: typed boundaries, deterministic verification, and cross-model audits.',
+    lead: 'We build and operate autonomous software — multi-venue trading infrastructure, real-time audio DSP, and agent workflows — under our own Living Systems Methodology: typed boundaries, deterministic verification, and cross-model audits.',
   },
   systems: {
     id: 'systems',
@@ -132,7 +132,7 @@ export const content: Site = {
     id: 'method',
     nav: 'Method',
     eyebrow: 'How we build',
-    title: 'The Living Systems method',
+    title: 'The Living Systems Methodology',
     lead: 'Every system here is built and operated under the Living Systems Methodology (LSM v1.4) and Architecture (LSA v5.4.0).',
     principles: [
       {
